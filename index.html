@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giorgos Kladouris - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="logo">Kladouris</a>
+        <div
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation"
+          role="button"
+          tabindex="0"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li>
+            <a href="#professional-development" class="nav-link"
+              >Professional Dev</a
+            >
+          </li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <img
+          src="assets/images/profile.jpeg"
+          alt="Profile photo of Giorgos Kladouris"
+          class="profile-photo"
+        />
+        <p class="intro">Hi, my name is</p>
+        <h1 class="name">Giorgos Kladouris</h1>
+        <h2 class="tagline">I design and build apps that make life easier</h2>
+        <p class="description">
+          I build mobile apps and work behind the scenes to make sure everything
+          runs smoothly. Making apps that people find simple and fun is what
+          drives me
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section fade-in">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I’m a mobile app developer with a passion for creating seamless,
+          user-friendly experiences. With experience building real-world
+          applications and handling both front-end and back-end challenges, I
+          focus on delivering high-quality, functional apps. I’m always learning
+          and experimenting with new tools and technologies to stay ahead in
+          this fast-evolving field.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section fade-in">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <!-- Tabs -->
+        <div class="tabs">
+          <button class="tab-btn active" data-target="work">Work</button>
+          <button class="tab-btn" data-target="personal">Personal</button>
+        </div>
+
+        <!-- Work Projects -->
+        <div class="projects-grid" id="work">
+          <div class="project-card">
+            <h3>Taxi Booking App</h3>
+            <p>
+              Developed a mobile app for booking taxis, allowing users to
+              request rides either through the app or via VoIP. The app features
+              real-time tracking, ride scheduling, and seamless communication
+              between drivers and passengers.
+            </p>
+            <span
+              >Flutter · Firebase · VoIP integration · RESTful API · Google Maps
+              API</span
+            >
+          </div>
+          <div class="project-card">
+            <h3>Hotel Management App</h3>
+            <p>
+              Developed a mobile app for hotel management that allows hotel
+              owners to track room statuses, view client statistics, and manage
+              bookings. For guests, the app offers a seamless experience with
+              features like check-in/check-out, room service requests, food
+              orders, and more. Additionally, the app integrates Bluetooth
+              technology, allowing clients to unlock their rooms directly from
+              their smartphones.
+            </p>
+            <span
+              >Flutter · Firebase · Bluetooth · RESTful API · Google Maps
+              API</span
+            >
+          </div>
+          <div class="project-card">
+            <h3>White-Label Food Ordering App</h3>
+            <p>
+              Developed a customizable white-label app that allows restaurants
+              and shops to offer their clients a seamless food ordering
+              experience. Customers can browse menus, place orders, and track
+              deliveries directly through the app. The app is designed to be
+              easily branded and integrated with different businesses, providing
+              a tailored solution for each client.
+            </p>
+            <span
+              >Flutter · Firebase · Stripe · RESTful API · Google Maps API</span
+            >
+          </div>
+          <div class="project-card">
+            <h3>Private Clinic Appointment & Exam Results App</h3>
+            <p>
+              Developed a mobile app for a private clinic that allows customers
+              to easily book appointments for in-house exams and view their
+              results. The app offers features like real-time booking,
+              appointment reminders, and secure access to exam results. It
+              provides a seamless experience for users to manage their health
+              appointments and track their progress.
+            </p>
+            <span
+              >Flutter · Firebase · RESTful API · Push Notifications · Secure
+              File Storage</span
+            >
+          </div>
+          <div class="project-card">
+            <h3>Cooking Oil Factory Management Website</h3>
+            <p>
+              Developed a management website for a cooking oil factory to
+              streamline operations and monitor production. The website allows
+              factory managers to track inventory, manage orders, monitor
+              production processes, and generate reports. It also features a
+              dashboard for real-time data and analytics to optimize factory
+              operations and improve decision-making.
+            </p>
+            <span>HTML · CSS · JavaScript · Laravel · MySQL</span>
+          </div>
+          <div class="project-card">
+            <h3>Oil Tank Level Measurement System</h3>
+            <p>
+              Developed an Arduino-based system to measure the oil level in a
+              tank using sound waves. The system utilizes a sound sensor to emit
+              and measure the reflection of sound waves, calculating the oil
+              level based on the time it takes for the sound to travel to the
+              surface. This solution provides an innovative way to monitor tank
+              levels in real-time without the need for physical contact.
+            </p>
+            <span>Arduino · Sound Sensor · RESTful API</span>
+          </div>
+          <div class="project-card">
+            <h3>Transfer Agent Management App</h3>
+            <p>
+              Developed a mobile app for transfer agents to manage and organize
+              their operations, including driver assignments, supplier
+              coordination, and partner management. The app allows agents to
+              schedule, track, and optimize transfers, ensuring smooth
+              communication between all parties. It also features real-time
+              updates, reporting, and analytics to help agents efficiently
+              manage their network and resources.
+            </p>
+            <span
+              >Flutter · Firebase · RESTful API · Google Maps API · Push
+              Notifications</span
+            >
+          </div>
+        </div>
+
+        <!-- Personal Projects -->
+        <div class="projects-grid" id="personal" style="display: none">
+          <div class="project-card">
+            <h3>YelpCamp</h3>
+            <p>A full-stack app for creating and reviewing campgrounds.</p>
+            <span>MongoDB · Express · Node.js · Bootstrap</span>
+          </div>
+          <div class="project-card">
+            <h3>Color Game</h3>
+            <p>A fun RGB guessing game using jQuery and Bootstrap.</p>
+            <span>JavaScript · jQuery · CSS</span>
+          </div>
+          <div class="project-card">
+            <h3>Voice-Controlled Arduino Car</h3>
+            <p>
+              Developed an Arduino-based car that can be controlled via voice
+              commands using a mobile app. The car responds to commands like
+              "forward," "backward," "left," "right," and "stop," allowing for
+              hands-free operation. The system uses a Bluetooth module to
+              connect the car to the mobile app, and a voice recognition feature
+              processes the commands and sends them to the Arduino.
+            </p>
+            <span>Arduino · Bluetooth · Voice Recognition · Flutter</span>
+          </div>
+          <div class="project-card">
+            <h3>Food Recognition via Image</h3>
+            <p>
+              Developed a food recognition system that uses image processing and
+              machine learning to identify various food items from photos. The
+              system utilizes a convolutional neural network (CNN) trained on a
+              dataset of food images to classify and recognize different types
+              of food. The app allows users to take a picture of their meal, and
+              the system returns the name and nutritional information of the
+              food item.
+            </p>
+            <span
+              >Python · TensorFlow · Keras · OpenCV · Convolutional Neural
+              Networks</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section fade-in">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Mobile Developer | Digital Academy</h3>
+              <span class="timeline-date">2021 – Present</span>
+              <p>
+                Focused mainly on mobile development using Flutter, delivering
+                cross-platform mobile apps. Also, worked on backend tasks using
+                Laravel for API development, database management, and ensuring
+                smooth integration between the front-end and back-end.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section fade-in">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Software Engineering | University of Peloponnese</h3>
+              <span class="timeline-date">2018 – 2022</span>
+              <p>
+                Graduated with a degree in Software Engineering, focusing on
+                software development, algorithms, and web technologies. Gained
+                practical experience through hands-on projects and internships,
+                applying theoretical knowledge to real-world applications.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>AI Programming Summer School | WorkEarly</h3>
+              <span class="timeline-date">2024</span>
+              <p>
+                Participated in an AI programming course that provided a
+                comprehensive introduction to artificial intelligence and
+                machine learning. Gained foundational knowledge in AI
+                techniques, algorithms, and their practical applications,
+                enhancing my understanding of this rapidly evolving field.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="professional-development" class="section fade-in">
+      <div class="container">
+        <h2>Professional Development</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Udemy – Various Courses</h3>
+              <span class="timeline-date">2020 – Present</span>
+              <p>
+                Completed a series of courses on Udemy covering a broad range of
+                topics, including modern JavaScript, full-stack development, web
+                technologies, and mobile app development. These courses helped
+                strengthen my skills in areas such as front-end and back-end
+                programming, frameworks, and best practices.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Self-study</h3>
+              <span class="timeline-date">2019 – Present</span>
+              <p>
+                Continuously learning algorithms, data structures, and advanced
+                web technologies via tutorials and hands-on projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section fade-in">
+      <div class="container contact-container">
+        <h2>Contact Me</h2>
+        <p>
+          Feel free to reach out via email or phone, or send me a message below!
+        </p>
+        <div class="contact-info">
+          <a
+            href="mailto:kladoyris@hotmail.gr"
+            class="contact-item"
+            target="_blank"
+            rel="noopener"
+          >
+            📧 kladoyris@hotmail.gr
+          </a>
+          <a href="tel:+306970859670" class="contact-item">
+            📞 +30 6970 859 670
+          </a>
+          <a
+            href="https://github.com/kladoyris-G"
+            class="contact-item"
+            target="_blank"
+            rel="noopener"
+          >
+            <img
+              src="assets/svg/github.svg"
+              alt="GitHub icon"
+              width="16"
+              height="16"
+              style="margin-right: 4px"
+            />
+            GitHub
+          </a>
+        </div>
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/yourformid"
+          method="POST"
+        >
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input
+            type="email"
+            name="_replyto"
+            placeholder="Your Email"
+            required
+          />
+          <textarea
+            name="message"
+            rows="5"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Giorgos Kladouris</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
