@@ -98,7 +98,7 @@ a {
   display: flex;
   align-items: center;
   padding: 0 2rem;
-  background: linear-gradient(120deg, #0a192f, #112240);
+  /* background: linear-gradient(120deg, #0a192f, #112240); */
   background: url(../assets/images/background_hero.png);
   background-size: cover;
   background-position: center;
