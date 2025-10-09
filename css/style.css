@@ -94,10 +94,15 @@ a {
 /* Hero */
 .hero {
   height: 100vh;
+  width: 100%;
   display: flex;
   align-items: center;
   padding: 0 2rem;
   background: linear-gradient(120deg, #0a192f, #112240);
+  background: url(../assets/images/background_hero.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   text-align: center;
   flex-direction: column;
   justify-content: center;
